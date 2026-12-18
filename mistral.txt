@@ -1,0 +1,3 @@
+
+
+After the seminal paper "Attention Is All You Need" released in 2019, transformer models (and especially large language models) became one the most disruptive technology in recent history, with an adoption rate never seen before: 

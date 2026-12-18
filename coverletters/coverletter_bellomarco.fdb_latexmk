@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1797248112.3674 "/home/mhetac/Documents/cv/coverletters/coverletter_bellomarco.tex" "coverletter_bellomarco.pdf" "coverletter_bellomarco" 1797248113.40732 0
+["pdflatex"] 1797437376.19828 "/home/mhetac/Documents/cv/coverletters/coverletter_bellomarco.tex" "coverletter_bellomarco.pdf" "coverletter_bellomarco" 1797437376.82915 0
   "/home/mhetac/.texlive2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1796838572 3520866 a08c8a79b81295f5bed690cecb7f348b ""
-  "/home/mhetac/Documents/cv/coverletters/coverletter_bellomarco.tex" 1797248112.10726 7725 bafc761bb2938222a63a657e426f51a6 ""
+  "/home/mhetac/Documents/cv/coverletters/coverletter_bellomarco.tex" 1797437376.00096 8185 c9297fd104cfb4c9d9f78efab5e9fb9d ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1622837620 2920 d63721872b8c77041b88e51b8f7c291d ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands1.enc" 1651520503 2608 3139db8e1f9371a4f87c0715d17fa217 ""
@@ -178,9 +178,9 @@
   "/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty" 1727642399 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1795478400 43785 66587115382950aca692b5f6e3c2fb74 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1796839627 4755195 3c5faef81edf49ccae7e9a68cad95466 ""
-  "coverletter_bellomarco.aux" 1797248113.31785 204 62e1fd4701e2c442b920a2c9a7425a48 "pdflatex"
-  "coverletter_bellomarco.out" 1797248113.18685 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "coverletter_bellomarco.tex" 1797248112.10726 7725 bafc761bb2938222a63a657e426f51a6 ""
+  "coverletter_bellomarco.aux" 1797437376.75801 204 62e1fd4701e2c442b920a2c9a7425a48 "pdflatex"
+  "coverletter_bellomarco.out" 1797437376.67231 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "coverletter_bellomarco.tex" 1797437376.00096 8185 c9297fd104cfb4c9d9f78efab5e9fb9d ""
   (generated)
   "coverletter_bellomarco.aux"
   "coverletter_bellomarco.fls"
